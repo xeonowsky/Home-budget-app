@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Home budget</string>
+    <string name="total_balance">Total balance: %1$.2f</string>
+    <string name="expense_name_hint">Expense name</string>
+    <string name="amount_hint">Amount</string>
+    <string name="button_add">Add expense</string>
+    <string name="toast_added">Expense added successfully!</string>
+    <string name="error_invalid_amount">Enter a valid amount</string>
+    <string name="empty_fields_error">This field is empty!</string>
+    <string name="no_expenses">No expenses on the list</string>
+    <string name="toast_updated">Expanse is updated</string>
+    <string name="button_save">Save</string>
+</resources>

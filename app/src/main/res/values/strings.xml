@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Budżet domowy</string>
+    <string name="total_balance">Całkowity balans: %1$.2f</string>
+    <string name="expense_name_hint">Nazwa wydatku</string>
+    <string name="amount_hint">Kwota</string>
+    <string name="button_add">Dodaj wydatek</string>
+    <string name="toast_added">Wydatek został dodany!</string>
+    <string name="empty_fields_error">Pole jest puste!</string>
+    <string name="error_invalid_amount">Wprowadz poprawną kwotę</string>
+    <string name="no_expenses">List jest pusta</string>
+    <string name="toast_updated">Wydatek zaktualizowany</string>
+    <string name="button_save">Zapisz</string>
+</resources>
